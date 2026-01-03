@@ -40,7 +40,7 @@ jobs:
       - name: Install Packages
         run: npm install
       - name: Build site
-        run: npm build
+        run: npx vite build
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
